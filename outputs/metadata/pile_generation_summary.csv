@@ -1,0 +1,2 @@
+n_fragments,angle_of_repose_deg,estimated_cone_base_radius_m,estimated_cone_height_m,actual_x_span_m,actual_y_span_m,actual_z_span_m,target_packing_fraction,collision_radius_scale,separation_factor,trials_per_fragment
+100,38.0,0.6696525926961662,0.5231899454264718,1.290084536970446,1.2300922035476534,0.3862899356964691,0.62,0.6,0.92,1800
